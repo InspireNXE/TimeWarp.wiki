@@ -1,2 +1,1 @@
-* [[Commands|Commands]]
 * [[Configuration|Configuration]]
