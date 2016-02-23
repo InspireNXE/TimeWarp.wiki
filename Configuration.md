@@ -31,4 +31,4 @@ Below is a description of what each node option is for and what type of variable
 |:------------------------------------:|:-----------------------------------------------------------------------------------------------------------------|:---------------|
 | `sync.worlds.<world_name>.enabled`   | If true, it will use custom time settings for this world.                                                        | Boolean        |
 | `sync.worlds.<world_name>.length`    | Day length in milliseconds. 86400000 for normal day on Earth and 24000000 for a normal Minecraft day.            | Long           |
-| `sync.worlds.<world_name>.timezone`  | The timezone to use as a reference point. Defaults to server timezone. Click [here](wiki/ZoneIds) for available timezones. | String |
+| `sync.worlds.<world_name>.timezone`  | The timezone to use as a reference point. Defaults to server timezone. Click [here](ZoneIds) for available timezones. | String |
