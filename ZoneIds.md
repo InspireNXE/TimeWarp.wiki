@@ -1,4 +1,4 @@
-Below is a list of compatible ZoneIDs (timezones) with TimeWarp's configuration.
+Below is a list of compatible ZoneIds (timezones) with TimeWarp's configuration.
 
 |             ZoneID             |
 |:-------------------------------|
